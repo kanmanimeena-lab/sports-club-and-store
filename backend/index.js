@@ -1,6 +1,7 @@
 const express = require("express");
 const cors = require("cors");
 const mongoose = require("mongoose");
+require("dotenv").config()
 
 
 const app = express()
@@ -15,7 +16,7 @@ const product = mongoose.model("product",
   image:String},"product")
 
 
-mongoose.connect("mongodb://127.0.0.1:27017/sports")
+mongoose.connect(process.env.MONGO_URI)
 .then(()=>console.log("database connected"))
 .catch(()=>console.log("unable to connect"))
 
