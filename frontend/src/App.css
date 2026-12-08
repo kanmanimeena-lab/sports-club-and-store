@@ -1,0 +1,27 @@
+body {
+  font-family: 'Outfit', sans-serif;
+
+   background: linear-gradient(
+    135deg,
+    #080B1F,
+    #160D36,
+    #24104A
+  );
+  color: #FFFFFF;
+}
+
+h1, h2, h3, .brand {
+  font-family: 'Bebas Neue', sans-serif;
+}
+
+.hero-banner {
+  background: linear-gradient(
+    135deg,
+    #080B1F 0%,
+    #160D36 50%,
+    #24104A 100%
+  );
+
+  min-height: 100vh;
+  color: white;
+}
