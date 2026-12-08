@@ -11,7 +11,7 @@ const AthleticsRegistration = () => {
 
   const athlete = routerLocation.state?.athlete;
 
-  const { athletes, setathletes } = useContext(AthleteContext);
+  const { setathletes } = useContext(AthleteContext);
 
   const [update, setupdate] = useState(null);
 
