@@ -80,7 +80,7 @@ const AthleticsRegistration = () => {
       status
     };
 
-    axios.post("http://localhost:5000/add", newstudent)
+   axios.post("https://sports-club-and-store.onrender.com/add", newstudent)
       .then((response) => {
 
         console.log("Athlete added:", response.data);
@@ -120,7 +120,7 @@ const AthleticsRegistration = () => {
       status
     };
 
-    axios.put("http://localhost:5000/update", updated)
+    axios.put("https://sports-club-and-store.onrender.com/update", updated)
       .then((response) => {
 
         console.log("Athlete updated:", response.data);

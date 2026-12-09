@@ -39,7 +39,7 @@ const Sports = () => {
 
   // Get products from MongoDB
   useEffect(() => {
-    axios.get("http://localhost:5000/product")
+     axios.get("https://sports-club-and-store.onrender.com/product")
       .then((response) => {
         console.log(response.data);
         setdisplay(response.data);
@@ -80,7 +80,7 @@ const Sports = () => {
       stock: stock
     };
 
-    axios.put("http://localhost:5000/update", updated)
+axios.put("https://sports-club-and-store.onrender.com/update", updated)
       .then((response) => {
         console.log("Product updated", response.data);
 
@@ -123,7 +123,7 @@ const Sports = () => {
       stock
     };
 
-    axios.post("http://localhost:5000/add", newProduct)
+ axios.post("https://sports-club-and-store.onrender.com/add", newProduct)
       .then((response) => {
         console.log("Product added");
         setdisplay((previousDisplay) => [
@@ -149,7 +149,7 @@ const Sports = () => {
 
     if (!confirmDelete) return;
 
-    axios.delete(`http://localhost:5000/delete/${id}`)
+   axios.delete(`https://sports-club-and-store.onrender.com/delete/${id}`)
       .then(() => {
         setdisplay((previousDisplay) =>
           previousDisplay.filter((item) => item._id !== id)

@@ -16,7 +16,7 @@ const Records = () => {
 
   // GET - FETCH ATHLETE DATA
   useEffect(() => {
-    axios.get("http://localhost:5000/athletelist")
+   axios.get("https://sports-club-and-store.onrender.com/athletelist")
       .then((response) => {
         setathletes(response.data);
         console.log("Athlete data:", response.data);
@@ -37,7 +37,7 @@ const Records = () => {
 
     if (!confirmDelete) return;
 
-    axios.delete(`http://localhost:5000/delete/${id}`)
+   axios.delete(`https://sports-club-and-store.onrender.com/delete/${id}`)
       .then((response) => {
         setathletes((previousDisplay) =>
           previousDisplay.filter((item) => item._id !== id)
