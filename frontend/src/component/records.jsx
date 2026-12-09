@@ -37,7 +37,7 @@ const Records = () => {
 
     if (!confirmDelete) return;
 
-   axios.delete(`https://sports-club-and-store.onrender.com/delete/${id}`)
+   axios.delete(`https://sports-club-and-store.onrender.com/deletelist/${id}`)
       .then((response) => {
         setathletes((previousDisplay) =>
           previousDisplay.filter((item) => item._id !== id)

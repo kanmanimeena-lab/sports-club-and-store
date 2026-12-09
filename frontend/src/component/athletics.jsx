@@ -80,7 +80,7 @@ const AthleticsRegistration = () => {
       status
     };
 
-   axios.post("https://sports-club-and-store.onrender.com/add", newstudent)
+   axios.post( "https://sports-club-and-store.onrender.com/addlist", newstudent)
       .then((response) => {
 
         console.log("Athlete added:", response.data);
@@ -120,7 +120,7 @@ const AthleticsRegistration = () => {
       status
     };
 
-    axios.put("https://sports-club-and-store.onrender.com/update", updated)
+    axios.put("https://sports-club-and-store.onrender.com/updatelist", updated)
       .then((response) => {
 
         console.log("Athlete updated:", response.data);
@@ -135,7 +135,7 @@ const AthleticsRegistration = () => {
 
         alert("Athlete updated successfully!");
 
-        navigate("/records");
+        navigate("/dashboard");
 
       })
       .catch((error) => {
