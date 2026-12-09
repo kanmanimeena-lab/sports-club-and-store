@@ -1,7 +1,11 @@
 const express = require("express");
 const mongoose = require("mongoose");
 const cors = require("cors");
-require("dotenv").config()
+require("dotenv").config({
+  path: __dirname + "/.env"
+});
+
+console.log("MONGO_URI loaded:", Boolean(process.env.MONGO_URI));
 
 const app = express();
 

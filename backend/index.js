@@ -1,8 +1,11 @@
 const express = require("express");
 const cors = require("cors");
 const mongoose = require("mongoose");
-require("dotenv").config()
+require("dotenv").config({
+  path: __dirname + "/.env"
+});
 
+console.log("MONGO_URI loaded:", Boolean(process.env.MONGO_URI));
 
 const app = express()
 app.use(express.json())
@@ -18,7 +21,7 @@ const product = mongoose.model("product",
 
 mongoose.connect(process.env.MONGO_URI)
 .then(()=>console.log("database connected"))
-.catch(()=>console.log("unable to connect"))
+.catch((error) => console.log("DB connection error:", error.message))
 
 app.post("/add",async function(req,res){
 
@@ -39,9 +42,8 @@ try{
   res.json(data)
 }
 catch(error){
-
-res.send(500).json({message : "unable tp fetch products"})
-
+  console.log(error);
+  res.status(500).json({message : "unable to fetch products"});
 }
 })
 
